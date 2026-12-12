@@ -118,7 +118,7 @@ function Invoke-TMFetchKristalReference {
 }
 
 function Resolve-TMKristal {
-    $pinnedReference = 'eaf9e0ef4472f2a8090a76fc8b6194230c3e30f7'
+    $pinnedReference = 'eeb62345937bb572561174d973d8e51f6327c869'
     $configuredReference = $env:THRASH_MACHINE_KRISTAL_REF
     $reference = if ($configuredReference) { $configuredReference } else { $pinnedReference }
     $source = $env:THRASH_MACHINE_KRISTAL_SOURCE
